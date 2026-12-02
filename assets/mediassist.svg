@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-label="MediAssist — simulated prescription scanning interface">
+  <defs>
+    <linearGradient id="mabg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1512"/>
+      <stop offset="1" stop-color="#070b0a"/>
+    </linearGradient>
+    <radialGradient id="maglow" cx=".8" cy="0" r=".9">
+      <stop offset="0" stop-color="#35d2a4" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#35d2a4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="laser" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35d2a4" stop-opacity="0"/>
+      <stop offset="1" stop-color="#9af4d8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="420" rx="10" fill="url(#mabg)"/>
+  <rect width="800" height="420" rx="10" fill="url(#maglow)"/>
+  <rect x="1" y="1" width="798" height="42" rx="9" fill="#ffffff" fill-opacity=".03"/>
+  <g fill="#ffffff" fill-opacity=".2">
+    <circle cx="26" cy="22" r="4" fill="#35d2a4"/><circle cx="40" cy="22" r="4"/><circle cx="54" cy="22" r="4"/>
+  </g>
+  <text x="76" y="27" font-family="'Courier New', monospace" font-size="11" letter-spacing="2" fill="#8d8a84">MEDIASSIST / PRESCRIPTION SCAN</text>
+  <rect x="668" y="13" width="104" height="19" fill="#35d2a4" fill-opacity=".12" stroke="#35d2a4" stroke-opacity=".45"/>
+  <text x="720" y="26" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" letter-spacing="2" fill="#6ff0c8">SIMULATION</text>
+
+  <!-- scanner -->
+  <rect x="36" y="66" width="330" height="318" rx="4" fill="#080d0c" stroke="#35d2a4" stroke-opacity=".28"/>
+  <g stroke="#35d2a4" stroke-opacity=".5" stroke-width="2" fill="none">
+    <path d="M48 78h18M48 78v18"/><path d="M354 78h-18M354 78v18"/>
+    <path d="M48 372h18M48 372v-18"/><path d="M354 372h-18M354 372v-18"/>
+  </g>
+
+  <!-- prescription -->
+  <g transform="translate(96 88)">
+    <rect width="210" height="262" fill="#f6f3ec"/>
+    <rect width="210" height="34" fill="#e9e4d8"/>
+    <text x="12" y="15" font-family="'Courier New', monospace" font-size="7" font-weight="700" fill="#2b2b2b">DR. A. RAO</text>
+    <text x="12" y="26" font-family="'Courier New', monospace" font-size="4.6" fill="#7d766a">MBBS, MD · BENGALURU</text>
+    <text x="186" y="24" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#1d2a4a">Rx</text>
+    <line x1="12" y1="44" x2="198" y2="44" stroke="#d8d2c4"/>
+    <text x="12" y="58" font-family="'Courier New', monospace" font-size="4.6" fill="#7d766a">Patient: J. P · 28 Y · M</text>
+    <g stroke="#c9c2b2" stroke-width="2" stroke-linecap="round">
+      <line x1="12" y1="74" x2="118" y2="74"/><line x1="12" y1="88" x2="150" y2="88"/>
+    </g>
+
+    <rect x="6" y="108" width="198" height="30" fill="#35d2a4" fill-opacity=".18" stroke="#35d2a4"/>
+    <text x="12" y="122" font-family="'Courier New', monospace" font-size="6.6" font-weight="700" fill="#06301f">Paracetamol 500mg</text>
+    <text x="12" y="134" font-family="'Courier New', monospace" font-size="4.8" fill="#5d7a6e">1 - 0 - 1 · after food · 5 days</text>
+
+    <rect x="6" y="150" width="186" height="30" fill="#35d2a4" fill-opacity=".18" stroke="#35d2a4"/>
+    <text x="12" y="164" font-family="'Courier New', monospace" font-size="6.6" font-weight="700" fill="#06301f">Cetirizine 10mg</text>
+    <text x="12" y="176" font-family="'Courier New', monospace" font-size="4.8" fill="#5d7a6e">0 - 0 - 1 · at night · 5 days</text>
+
+    <rect x="6" y="192" width="204" height="30" fill="#35d2a4" fill-opacity=".18" stroke="#35d2a4"/>
+    <text x="12" y="206" font-family="'Courier New', monospace" font-size="6.6" font-weight="700" fill="#06301f">Pantoprazole 40mg</text>
+    <text x="12" y="218" font-family="'Courier New', monospace" font-size="4.8" fill="#5d7a6e">1 - 0 - 0 · before food · 7 days</text>
+  </g>
+
+  <rect x="96" y="234" width="210" height="6" fill="url(#laser)"/>
+  <rect x="96" y="236" width="210" height="1.6" fill="#d6fff2"/>
+
+  <text x="201" y="372" text-anchor="middle" font-family="'Courier New', monospace" font-size="9" letter-spacing="1.6" fill="#6ff0c8">ANALYSIS READY</text>
+
+  <!-- extracted panel -->
+  <text x="396" y="86" font-family="'Courier New', monospace" font-size="10" letter-spacing="2.2" fill="#8d8a84">EXTRACTED MEDICINES</text>
+
+  <g>
+    <rect x="394" y="98" width="370" height="54" rx="3" fill="#35d2a4" fill-opacity=".07" stroke="#35d2a4" stroke-opacity=".4"/>
+    <circle cx="414" cy="125" r="8" fill="#35d2a4"/>
+    <path d="M410 125l3 3 5-6" fill="none" stroke="#06231a" stroke-width="1.8"/>
+    <text x="432" y="122" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#eef7f3">Paracetamol</text>
+    <text x="432" y="138" font-family="'Courier New', monospace" font-size="10" fill="#7fa79a">500 mg · twice daily</text>
+    <text x="748" y="126" text-anchor="end" font-family="'Courier New', monospace" font-size="10" fill="#6ff0c8">99%</text>
+  </g>
+
+  <g>
+    <rect x="394" y="162" width="370" height="54" rx="3" fill="#35d2a4" fill-opacity=".07" stroke="#35d2a4" stroke-opacity=".4"/>
+    <circle cx="414" cy="189" r="8" fill="#35d2a4"/>
+    <path d="M410 189l3 3 5-6" fill="none" stroke="#06231a" stroke-width="1.8"/>
+    <text x="432" y="186" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#eef7f3">Cetirizine</text>
+    <text x="432" y="202" font-family="'Courier New', monospace" font-size="10" fill="#7fa79a">10 mg · at night</text>
+    <text x="748" y="190" text-anchor="end" font-family="'Courier New', monospace" font-size="10" fill="#6ff0c8">97%</text>
+  </g>
+
+  <g>
+    <rect x="394" y="226" width="370" height="54" rx="3" fill="#35d2a4" fill-opacity=".07" stroke="#35d2a4" stroke-opacity=".4"/>
+    <circle cx="414" cy="253" r="8" fill="#35d2a4"/>
+    <path d="M410 253l3 3 5-6" fill="none" stroke="#06231a" stroke-width="1.8"/>
+    <text x="432" y="250" font-family="'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#eef7f3">Pantoprazole</text>
+    <text x="432" y="266" font-family="'Courier New', monospace" font-size="10" fill="#7fa79a">40 mg · before food</text>
+    <text x="748" y="254" text-anchor="end" font-family="'Courier New', monospace" font-size="10" fill="#6ff0c8">95%</text>
+  </g>
+
+  <g font-family="'Courier New', monospace" font-size="9.5" fill="#8d8a84">
+    <text x="396" y="312">INTERACTION RISK</text>
+    <rect x="520" y="305" width="180" height="4" fill="#ffffff" fill-opacity=".1"/>
+    <rect x="520" y="305" width="32" height="4" fill="#35d2a4"/>
+    <text x="736" y="312" fill="#6ff0c8">LOW</text>
+
+    <text x="396" y="338">SCHEDULE FIT</text>
+    <rect x="520" y="331" width="180" height="4" fill="#ffffff" fill-opacity=".1"/>
+    <rect x="520" y="331" width="148" height="4" fill="#35d2a4"/>
+    <text x="736" y="338" fill="#6ff0c8">GOOD</text>
+
+    <text x="396" y="364">CONFIDENCE</text>
+    <rect x="520" y="357" width="180" height="4" fill="#ffffff" fill-opacity=".1"/>
+    <rect x="520" y="357" width="173" height="4" fill="#35d2a4"/>
+    <text x="736" y="364" fill="#6ff0c8">96%</text>
+  </g>
+</svg>

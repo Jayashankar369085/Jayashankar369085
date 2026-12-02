@@ -1,36 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Jayashankar — Software Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Jayashankar P — software developer, Bengaluru">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#121317"/>
-      <stop offset="0.55" stop-color="#0b0b0d"/>
-      <stop offset="1" stop-color="#140d0a"/>
+      <stop offset="0" stop-color="#111013"/>
+      <stop offset=".55" stop-color="#0b0b0c"/>
+      <stop offset="1" stop-color="#0d0c0e"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.86" cy="0.18" r="0.6">
-      <stop offset="0" stop-color="#e2571f" stop-opacity="0.22"/>
+    <radialGradient id="glow" cx=".18" cy=".1" r=".9">
+      <stop offset="0" stop-color="#e2571f" stop-opacity=".26"/>
+      <stop offset=".55" stop-color="#e2571f" stop-opacity=".05"/>
       <stop offset="1" stop-color="#e2571f" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#f2efe9" stroke-opacity="0.045"/>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8f959f"/>
+      <stop offset=".32" stop-color="#2a2d33"/>
+      <stop offset=".6" stop-color="#6d737d"/>
+      <stop offset="1" stop-color="#191b1f"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#ded9d0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0v48" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="320" fill="url(#bg)"/>
-  <rect width="1200" height="320" fill="url(#glow)"/>
-  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#grid)"/>
+  <rect width="1200" height="340" fill="url(#glow)"/>
   <rect x="0" y="0" width="1200" height="3" fill="#e2571f"/>
+  <rect x="0" y="337" width="1200" height="3" fill="#ffffff" fill-opacity=".08"/>
 
-  <g opacity="0.9">
-    <circle cx="1006" cy="160" r="122" fill="none" stroke="#e2571f" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3 8"/>
-    <circle cx="1006" cy="160" r="94" fill="none" stroke="#f2efe9" stroke-opacity="0.1" stroke-width="1"/>
-    <circle cx="1006" cy="160" r="64" fill="#0b0b0d" fill-opacity="0.55" stroke="#e2571f" stroke-opacity="0.45" stroke-width="1"/>
-    <path d="M1006 32v24M1006 264v24M878 160h24M1110 160h24" stroke="#e2571f" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="1006" y="178" fill="#f2efe9" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" text-anchor="middle" letter-spacing="-1">JP</text>
-    <text x="1006" y="308" fill="#8d887e" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" letter-spacing="4">BENGALURU · IN</text>
+  <!-- monogram plate -->
+  <g transform="translate(925 58)">
+    <path d="M150 0 279 52 300 150 279 248 150 300 21 248 0 150 21 52Z" fill="url(#metal)" fill-opacity=".9"/>
+    <path d="M150 14 267 62 286 150 267 238 150 286 33 238 14 150 33 62Z" fill="#0c0d10"/>
+    <path d="M150 26 253 68 270 150 253 232 150 274 47 232 30 150 47 68Z" fill="none" stroke="#e2571f" stroke-opacity=".55" stroke-width="2"/>
+    <g fill="none" stroke="url(#ink)" stroke-width="15" stroke-linecap="round">
+      <path d="M139 96v64c0 16-11 27-26 27-12 0-21-6-25-16"/>
+      <path d="M158 187V96h15a26 26 0 0 1 0 52h-15"/>
+    </g>
+    <rect x="140" y="196" width="46" height="4" rx="2" fill="#e2571f"/>
   </g>
 
-  <text x="86" y="112" fill="#e2571f" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="6.5">PORTFOLIO / 2026</text>
-  <text x="82" y="186" fill="#f2efe9" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-2.5">JAYASHANKAR</text>
-  <text x="86" y="228" fill="#b8b3a9" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3.2">SOFTWARE DEVELOPER · COMPUTER SCIENCE ENGINEER</text>
-  <rect x="86" y="252" width="74" height="3" fill="#e2571f"/>
-  <text x="86" y="287" fill="#807b72" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4">FULL-STACK · AI SYSTEMS · MOBILE · COMPUTER VISION</text>
+  <!-- identity -->
+  <text x="72" y="112" font-family="'Courier New', monospace" font-size="15" letter-spacing="7" fill="#e2571f">SOFTWARE DEVELOPER</text>
+  <text x="70" y="196" font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="900" letter-spacing="-2" fill="url(#ink)">JAYASHANKAR</text>
+  <text x="720" y="196" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="86" fill="#e2571f">P</text>
+
+  <text x="72" y="238" font-family="'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#c9c4ba">Web · mobile · AI systems — built with intent, measured, and shipped.</text>
+
+  <g font-family="'Courier New', monospace" font-size="13" letter-spacing="3.5" fill="#8d887f">
+    <text x="72" y="292">BENGALURU, IN</text>
+    <text x="248" y="292">B.E. CSE · 9.32 CGPA</text>
+    <text x="536" y="292" font-size="11">SOFTWARE ENGINEER INTERN @ EDUINX</text>
+  </g>
+
+  <g fill="#e2571f">
+    <rect x="72" y="262" width="34" height="2"/>
+    <rect x="248" y="262" width="0" height="0"/>
+  </g>
 </svg>

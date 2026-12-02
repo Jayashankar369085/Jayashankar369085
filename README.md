@@ -1,134 +1,128 @@
 <div align="center">
-  <img src="./banner.svg" alt="Jayashankar — Software Developer" width="100%" />
+  <img src="./banner.svg" width="100%" alt="Jayashankar P — software developer, Bengaluru" />
 </div>
 
 <p align="center">
-  <a href="https://jayashankar-p.vercel.app/"><strong>Portfolio</strong></a>
+  <a href="https://jayashankar-p.vercel.app"><strong>Portfolio</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/jayashankar-p-a67315293">LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Jayashankar369085">GitHub</a>
+  <a href="https://www.kaggle.com/jayashankar369085">Kaggle</a>
+  &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/Jayashankar-P/">LeetCode</a>
   &nbsp;·&nbsp;
   <a href="mailto:jayashankaryt14@gmail.com">Email</a>
 </p>
 
 ---
 
-## About me
+## About
 
-I'm a computer science engineering student in Bengaluru who builds across the
-stack — responsive front-ends, FastAPI and Node services, relational and
-document databases, Flutter applications, and machine-learning models that have
-to behave outside a notebook.
+I'm a Computer Science Engineering student in Bengaluru who builds software the
+way a good chassis is built — measured, braced, and quiet about it.
 
-I learn by shipping. Recent builds include an AI voice interviewer, a
-medication-management app with a symptom model behind it, a scam checker for
-student job offers, and a touch-free automotive infotainment prototype. The
-through-line is interfaces that stay fast, readable and honest under pressure.
+My work sits across responsive front-ends, FastAPI and Node back-ends, relational
+and document databases, Flutter applications, and machine-learning models that
+have to behave predictably outside a notebook. I learn by shipping.
 
-Currently open to **internships and graduate software roles**.
+I'm currently a **Software Engineer Intern at Eduinx Pvt Ltd**, and open to
+internships and graduate software roles.
+
+---
+
+## Flagship — InterVue AI
+
+<img src="./assets/intervue.svg" width="100%" alt="InterVue AI — a robot interviewer, a live transcript and answer scoring" />
+
+An AI-powered voice interview platform: practice interviews with an interviewer
+that listens, asks follow-up questions and scores every answer. Built for the
+month-long AssemblyAI Voice Agent Hackathon, then deployed on AWS Amplify.
+
+`Next.js` · `AssemblyAI` · `Voice AI` · `AWS Amplify`
+
+**[Live demo](https://main.dhoxch7krfvdk.amplifyapp.com/)** ·
+**[Source](https://github.com/Jayashankar369085/InterVue_AI)**
 
 ---
 
 ## Featured projects
 
-### 1. InterVue AI
-An AI-powered voice interview platform: practice interviews with an interviewer
-that listens, asks follow-up questions and scores every answer.
+<table>
+<tr>
+<td width="50%" valign="top">
+  <img src="./assets/mediassist.svg" width="100%" alt="MediAssist — prescription scanning interface" />
+  <h3>MediAssist</h3>
+  <p>AI-powered smart medication management: prescription OCR, symptom analysis,
+  reminders and doctor appointments in one Flutter application, backed by a
+  FastAPI machine-learning service.</p>
+  <p><code>Flutter</code> · <code>Firebase</code> · <code>FastAPI</code> · <code>Scikit-learn</code></p>
+  <p><a href="https://github.com/Jayashankar369085/MediAssist">Source</a></p>
+</td>
+<td width="50%" valign="top">
+  <img src="./assets/gestura.svg" width="100%" alt="Gestura — hand landmark tracking over an infotainment interface" />
+  <h3>Gestura</h3>
+  <p>Gesture-controlled automotive infotainment: Python and MediaPipe read hand
+  landmarks in real time and map gestures to music, navigation and cabin
+  controls.</p>
+  <p><code>Python</code> · <code>MediaPipe</code> · <code>Computer Vision</code></p>
+  <p><a href="https://github.com/Jayashankar369085/Gesture_App">Source</a></p>
+</td>
+</tr>
+</table>
 
-**Stack:** Next.js · AssemblyAI · Voice AI · AWS Amplify
-
-[Live demo](https://main.dhoxch7krfvdk.amplifyapp.com/) · [Source](https://github.com/Jayashankar369085/InterVue_AI)
-
-### 2. MediAssist
-A Flutter healthcare application that brings medication reminders, symptom
-analysis, prescription OCR and doctor appointments into one app, backed by a
-FastAPI machine-learning service.
-
-**Stack:** Flutter · Dart · Firebase · Firestore · FastAPI · Scikit-learn
-
-[Source](https://github.com/Jayashankar369085/MediAssist)
-
-### 3. Gestura
-A gesture-controlled automotive infotainment prototype. MediaPipe hand
-landmarks are mapped to music, navigation and communication controls for
-touch-free interaction.
-
-**Stack:** Python · MediaPipe · Computer Vision · JavaScript
-
-[Source](https://github.com/Jayashankar369085/Gesture_App)
-
-<details>
-<summary><strong>More work</strong></summary>
-
-<br>
-
-- **VeriFYI** — checks internship and job offers and flags the ones that look like scams. [Live](https://main.d1o8jaoxaet2sg.amplifyapp.com/) · [Source](https://github.com/Jayashankar369085/VeriFYI)
-- **Imperial Wheels** — MERN luxury car and bike rental platform with booking and admin workflows. [Live](http://imperial-wheels-henna.vercel.app/) · [Source](https://github.com/Jayashankar369085/imperial-wheels)
-- **CruzeLab** — interactive car customisation platform built with PHP and MySQL. [Source](https://github.com/Jayashankar369085/cruzelab)
-- **Bengaluru Metro Route Finder** — Java desktop app that finds metro routes with graph traversal.
-
-</details>
+<p align="center">
+  <sub>
+    Also: <a href="https://github.com/Jayashankar369085/VeriFYI">VeriFYI</a> — an internship and job scam checker ·
+    <a href="https://github.com/Jayashankar369085/imperial-wheels">Imperial Wheels</a> — a MERN luxury rental platform
+  </sub>
+</p>
 
 ---
 
 ## Tech stack
 
-| Area | Technologies |
-| :-- | :-- |
-| **Languages** | Java · Python · C · C++ · JavaScript · Dart |
-| **Frontend** | HTML · CSS · JavaScript · React · Next.js · Bootstrap 5 |
-| **Backend** | Node.js · Express.js · FastAPI · PHP · REST APIs |
-| **Databases** | MySQL · MongoDB · MongoDB Atlas · Firebase · Firestore |
-| **AI / ML** | Pandas · NumPy · Scikit-learn · TensorFlow · MediaPipe |
-| **Tools & cloud** | Git · GitHub · AWS · Vercel · Firebase |
+| | |
+|---|---|
+| **Frontend** | HTML · CSS · JavaScript · React · Bootstrap 5 · Responsive design |
+| **Programming** | Java · Python · C · C++ · JavaScript · Dart |
+| **Backend & APIs** | Node.js · Express.js · FastAPI · PHP · REST APIs |
+| **Database & cloud** | MySQL · MongoDB · MongoDB Atlas · Firebase · Firestore |
+| **Mobile** | Flutter · Dart · Firebase integration |
+| **AI/ML & tools** | Pandas · NumPy · Scikit-learn · TensorFlow · MediaPipe · Git |
 
 ---
 
-## Experience & education
+## Experience
 
-**Deloitte — Data Analytics** · *Job simulation, Forage · Aug 2026*
-Worked through data analysis and forensic technology tasks, from raw data to
-business insight.
+### Professional
 
-**GE Aerospace — Explore Engineering** · *Job simulation, Forage · Aug 2026*
-Engineering job simulation worked through with the GE Aerospace team.
+**Software Engineer Intern** — Eduinx Pvt Ltd
+`17 Nov 2026 – Present` · Bengaluru, Karnataka
+Expected completion **16 May 2027** · 6-month internship
 
-**B.E. Computer Science & Engineering** · *9.32 CGPA*
-Recognised as an Outstanding Student in each academic year so far, linked to a
-college scholarship.
+### Virtual experience programs
+
+| Program | Company | Completed |
+|---|---|---|
+| Data Analytics Job Simulation (Forage) | Deloitte | Aug 2026 |
+| Explore Engineering Job Simulation (Forage) | GE Aerospace | Aug 2026 |
+
+<sub>Job simulations are learning programmes, not employment.</sub>
 
 ---
 
-## GitHub activity
+## Education & achievements
+
+**B.E. Computer Science & Engineering** — **9.32 CGPA**
+
+- **Outstanding Student** — recognised every academic year so far, linked to a college scholarship
+- **AssemblyAI Voice Agent Hackathon** — built InterVue AI
+- **WeMakeDevs × AWS Hackathon** — built VeriFYI
+- **WebXellence** — 2nd prize (2025), 3rd prize (2024)
+- **Kaggle** — Kaggriculture autonomous farming agent competition
+
+---
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Jayashankar369085&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+  <sub>Bengaluru, India · <a href="mailto:jayashankaryt14@gmail.com">jayashankaryt14@gmail.com</a></sub>
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/Jayashankar369085?label=Followers&style=flat-square&color=e2571f" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/Jayashankar369085?affiliations=OWNER&label=Stars&style=flat-square&color=e2571f" alt="GitHub stars" />
-  <a href="https://github.com/Jayashankar369085?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View-e2571f?style=flat-square" alt="Repositories" /></a>
-</p>
-
-<p align="center"><sub>Full contribution history lives on my <a href="https://github.com/Jayashankar369085">GitHub profile</a>.</sub></p>
-
----
-
-## Connect
-
-| Platform | Link |
-| :-- | :-- |
-| Portfolio | [jayashankar-p.vercel.app](https://jayashankar-p.vercel.app/) |
-| LinkedIn | [jayashankar-p-a67315293](https://www.linkedin.com/in/jayashankar-p-a67315293) |
-| GitHub | [Jayashankar369085](https://github.com/Jayashankar369085) |
-| Kaggle | [jayashankar369085](https://www.kaggle.com/jayashankar369085) |
-| LeetCode | [Jayashankar-P](https://leetcode.com/u/Jayashankar-P/) |
-| Email | [jayashankaryt14@gmail.com](mailto:jayashankaryt14@gmail.com) |
-
----
-
-<div align="center">
-  <sub>Build → break → learn → build again.</sub>
-</div>
