@@ -6,38 +6,26 @@
 
 <br>
 
-<a href="https://jayashankar-portfolio-car-themed.vercel.app/#home"><b>HOME</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#about"><b>ABOUT</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#skills"><b>SKILLS</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#projects"><b>PROJECTS</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#experience"><b>EXPERIENCE</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#credentials"><b>CERTIFICATIONS</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#results"><b>ACHIEVEMENTS</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#garage"><b>GARAGE</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#contact"><b>CONTACT</b></a>
+<a href="https://jayashankar-portfolio-car-themed.vercel.app/#home"><b>HOME</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#about"><b>ABOUT</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#skills"><b>SKILLS</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#projects"><b>PROJECTS</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#experience"><b>EXPERIENCE</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#credentials"><b>CERTIFICATIONS</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#results"><b>ACHIEVEMENTS</b></a> &nbsp;·&nbsp; <a href="https://jayashankar-portfolio-car-themed.vercel.app/#contact"><b>CONTACT</b></a>
 
 <br><br>
 
 <a href="https://jayashankar-portfolio-car-themed.vercel.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20START%20ENGINE-OPEN%20THE%20LIVE%20PORTFOLIO-ff5a1f?style=for-the-badge&labelColor=0b0b0c" alt="Open the live portfolio"></a>
 <a href="https://jayashankar-portfolio-car-themed.vercel.app/assets/resume/Jayashankar_resume.pdf"><img src="https://img.shields.io/badge/R%C3%89SUM%C3%89-DOWNLOAD%20PDF-0b0b0c?style=for-the-badge&labelColor=0b0b0c&color=2a2a2d&logo=adobeacrobatreader&logoColor=ff5a1f" alt="Download résumé"></a>
 
-<img src="assets/readme/road.svg" alt="" width="100%">
-
 </div>
+
+<div align="center"><img src="assets/readme/road.svg" alt="" width="100%"></div>
 
 <div align="center"><img src="assets/readme/h-01.svg" alt="01 — The driver: Precision is a habit. Not a feature." width="100%"></div>
 
 I'm a **Computer Science Engineering student in Bengaluru** who builds software the way a good chassis is built — measured, braced, and quiet about it.
 
-My work sits across responsive front-ends, **FastAPI and Node** back-ends, relational and document databases, **Flutter** applications and machine-learning models that have to behave predictably outside a notebook. I learn by shipping: **MediAssist, InterVue AI, VeriFYI** and a handful of experiments in between.
+My work sits across responsive front-ends, **FastAPI and Node** back-ends, relational and document databases, **Flutter** applications and machine-learning models that have to behave predictably outside a notebook. I learn by shipping: **InterVue AI, MediAssist, Gestura** and a handful of experiments in between.
 
-The automotive side isn't decoration. Vehicle interfaces, telemetry and touch-free controls are the problems I keep coming back to — which is why the garage below holds the three machines I actually study.
+The automotive side isn't decoration. Vehicle interfaces, telemetry and touch-free controls are the problems I keep coming back to — which is why this page looks like a dashboard.
 
-<div align="center">
-
-<img src="assets/readme/license.svg" alt="Driving licence card — Jayashankar P, B.E. CSE, 9.32 CGPA, open to internships and graduate roles" width="100%">
-
-</div>
-
-| | |
-|---|---|
-| 🎓 **Education** | B.E. Computer Science & Engineering · **9.32 / 10 CGPA** · Outstanding Student every academic year so far |
-| 🛠 **Disciplines** | Web · Mobile · AI/ML · Cloud |
-| 📍 **Based in** | Bengaluru, Karnataka |
-| 🏁 **Garage** | Thar Roxx · Fortuner · Defender |
-| 🟢 **Status** | Open to internships & graduate roles — [start a conversation ↗](https://jayashankar-portfolio-car-themed.vercel.app/#contact) |
+<p align="center"><img src="assets/readme/spec.svg" alt="Engineer spec sheet — Jayashankar P, B.E. CSE, 9.32 CGPA, open to internships and graduate roles" width="100%"></p>
 
 <div align="center"><img src="assets/readme/road.svg" alt="" width="100%"></div>
 
@@ -53,15 +41,23 @@ The automotive side isn't decoration. Vehicle interfaces, telemetry and touch-fr
 
 <div align="center"><img src="assets/readme/h-03.svg" alt="03 — Selected work: Built, tested, shipped." width="100%"></div>
 
-<p align="center">Seven projects across mobile, web, AI and computer vision. <b>Click any card</b> to open the live demo, the code or the full case study.</p>
+<p align="center">Three flagship builds up front, four compact ones after. <b>Click any slab</b> to open the live demo, the code or the case study.</p>
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top"><a href="https://jayashankar-portfolio-car-themed.vercel.app/#projects"><img src="assets/readme/p-1.svg" alt="MediAssist" width="100%"></a><br><sub><a href="https://jayashankar-portfolio-car-themed.vercel.app/#projects">Case study ↗</a></sub></td><td width="50%" align="center" valign="top"><a href="https://main.dhoxch7krfvdk.amplifyapp.com/"><img src="assets/readme/p-2.svg" alt="InterVue AI" width="100%"></a><br><sub><a href="https://main.dhoxch7krfvdk.amplifyapp.com/">Live demo ↗</a></sub></td></tr>
-<tr><td width="50%" align="center" valign="top"><a href="https://main.d1o8jaoxaet2sg.amplifyapp.com/"><img src="assets/readme/p-3.svg" alt="VeriFYI" width="100%"></a><br><sub><a href="https://main.d1o8jaoxaet2sg.amplifyapp.com/">Live demo ↗</a></sub></td><td width="50%" align="center" valign="top"><a href="http://imperial-wheels-henna.vercel.app/"><img src="assets/readme/p-4.svg" alt="Imperial Wheels" width="100%"></a><br><sub><a href="http://imperial-wheels-henna.vercel.app/">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Jayashankar369085/imperial-wheels">Code ↗</a></sub></td></tr>
-<tr><td width="50%" align="center" valign="top"><a href="https://jayashankar-portfolio-car-themed.vercel.app/#projects"><img src="assets/readme/p-5.svg" alt="Metro Route Finder" width="100%"></a><br><sub><a href="https://jayashankar-portfolio-car-themed.vercel.app/#projects">Case study ↗</a></sub></td><td width="50%" align="center" valign="top"><a href="https://github.com/Jayashankar369085/cruzelab"><img src="assets/readme/p-6.svg" alt="CruzeLab" width="100%"></a><br><sub><a href="https://github.com/Jayashankar369085/cruzelab">Code ↗</a></sub></td></tr>
-<tr><td width="50%" align="center" valign="top"><a href="https://github.com/Jayashankar369085/Gesture_App"><img src="assets/readme/p-7.svg" alt="Gesture Car Infotainment" width="100%"></a><br><sub><a href="https://github.com/Jayashankar369085/Gesture_App">Code ↗</a></sub></td><td width="50%" align="center" valign="middle"><a href="https://jayashankar-portfolio-car-themed.vercel.app/#projects"><img src="https://img.shields.io/badge/ALL%20CASE%20STUDIES-OPEN%20ON%20PORTFOLIO-ff5a1f?style=for-the-badge&labelColor=0b0b0c" alt="All case studies"></a><br><sub>Screenshots, stack and write-ups for every project</sub></td></tr>
-</table>
+<p align="center"><a href="https://main.dhoxch7krfvdk.amplifyapp.com/"><img src="assets/readme/proj-1-intervue.svg" alt="InterVue AI — AI interviewer simulation" width="100%"></a><br><sub><a href="https://main.dhoxch7krfvdk.amplifyapp.com/"><b>Live demo ↗</b></a></sub></p>
+
+<p align="center"><a href="https://jayashankar-portfolio-car-themed.vercel.app/#projects"><img src="assets/readme/proj-2-mediassist.svg" alt="MediAssist — prescription scanning simulation" width="100%"></a><br><sub><a href="https://jayashankar-portfolio-car-themed.vercel.app/#projects"><b>Case study ↗</b></a></sub></p>
+
+<p align="center"><a href="https://github.com/Jayashankar369085/Gesture_App"><img src="assets/readme/proj-3-gestura.svg" alt="Gestura — hand-gesture infotainment simulation" width="100%"></a><br><sub><a href="https://github.com/Jayashankar369085/Gesture_App"><b>Code ↗</b></a></sub></p>
+
+<p align="center"><code>— MORE FROM THE WORKSHOP —</code></p>
+
+<p align="center"><a href="https://main.d1o8jaoxaet2sg.amplifyapp.com/"><img src="assets/readme/proj-4-verifyi.svg" alt="VeriFYI — job scam detector" width="100%"></a><br><sub><a href="https://main.d1o8jaoxaet2sg.amplifyapp.com/">Live demo ↗</a></sub></p>
+
+<p align="center"><a href="http://imperial-wheels-henna.vercel.app/"><img src="assets/readme/proj-5-imperial-wheels.svg" alt="Imperial Wheels — rental platform" width="100%"></a><br><sub><a href="http://imperial-wheels-henna.vercel.app/">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Jayashankar369085/imperial-wheels">Code ↗</a></sub></p>
+
+<p align="center"><a href="https://jayashankar-portfolio-car-themed.vercel.app/#projects"><img src="assets/readme/proj-6-metro.svg" alt="Bengaluru Metro Route Finder" width="100%"></a><br><sub><a href="https://jayashankar-portfolio-car-themed.vercel.app/#projects">Case study ↗</a></sub></p>
+
+<p align="center"><a href="https://github.com/Jayashankar369085/cruzelab"><img src="assets/readme/proj-7-cruzelab.svg" alt="CruzeLab — car customization platform" width="100%"></a><br><sub><a href="https://github.com/Jayashankar369085/cruzelab">Code ↗</a></sub></p>
 
 <div align="center"><img src="assets/readme/road.svg" alt="" width="100%"></div>
 
@@ -104,17 +100,11 @@ One is a real internship. The others are industry job simulations. They are kept
 
 <div align="center"><img src="assets/readme/road.svg" alt="" width="100%"></div>
 
-<div align="center"><img src="assets/readme/h-07.svg" alt="07 — The passion: Three machines. One obsession." width="100%"></div>
+<div align="center"><img src="assets/readme/h-07.svg" alt="07 — The passion: Engines, interfaces, obsession." width="100%"></div>
 
-<p align="center"><b>The Thar Roxx is mine.</b> The Fortuner and the Defender are the two I'm working toward.</p>
+Outside the editor, I'm obsessed with cars — how they're engineered, how they communicate with the driver, and how a good interface keeps eyes on the road. That curiosity is what keeps pulling my projects toward vehicles, telemetry and touch-free control.
 
-<div align="center">
-
-<a href="https://jayashankar-portfolio-car-themed.vercel.app/#garage"><img src="assets/readme/garage.svg" alt="Garage: Mahindra Thar Roxx (owned), Toyota Fortuner and Land Rover Defender (the goal)" width="100%"></a>
-
-<a href="https://jayashankar-portfolio-car-themed.vercel.app/#garage"><img src="https://img.shields.io/badge/SPIN%20THEM%20IN%203D-OPEN%20THE%20GARAGE-ff5a1f?style=for-the-badge&labelColor=0b0b0c" alt="Open the 3D garage"></a>
-
-</div>
+<p align="center"><img src="assets/readme/passion.svg" alt="Obsessed with cars — automotive engineering, vehicle interfaces and telemetry, touch-free controls" width="100%"></p>
 
 <div align="center"><img src="assets/readme/road.svg" alt="" width="100%"></div>
 
